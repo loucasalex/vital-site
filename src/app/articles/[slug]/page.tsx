@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { ArticleCard } from "@/components/ArticleCard";
 import { ArticleContent } from "@/components/ArticleContent";
 import { Footer } from "@/components/Footer";
+import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
 import { Navbar } from "@/components/Navbar";
 import { SectionHeader } from "@/components/SectionHeader";
 import {
@@ -195,8 +196,13 @@ export default async function ArticlePage({
             <ArticleContent blocks={article.content} />
           </div>
 
+          {/* Medical disclaimer */}
+          <div className="mx-auto mt-12 max-w-3xl px-6 lg:px-0">
+            <MedicalDisclaimer />
+          </div>
+
           {/* Article footer: meta strip + category link */}
-          <div className="mx-auto mt-16 max-w-3xl border-t border-ink-line px-6 pt-8 lg:px-0">
+          <div className="mx-auto mt-12 max-w-3xl border-t border-ink-line px-6 pt-8 lg:px-0">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="text-sm text-cream-muted">
                 Filed under{" "}

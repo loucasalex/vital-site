@@ -38,5 +38,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [home, ...categoryEntries, ...articleEntries];
+  const staticPages: MetadataRoute.Sitemap = (
+    [
+      { path: "about", priority: 0.5 },
+      { path: "editorial-standards", priority: 0.5 },
+      { path: "press", priority: 0.4 },
+      { path: "privacy", priority: 0.3 },
+      { path: "terms", priority: 0.3 },
+    ] as const
+  ).map(({ path, priority }) => ({
+    url: `${SITE_URL}/${path}`,
+    lastModified: now,
+    changeFrequency: "yearly",
+    priority,
+  }));
+
+  return [home, ...categoryEntries, ...articleEntries, ...staticPages];
 }

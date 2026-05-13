@@ -5,7 +5,6 @@ import { useCallback, useEffect, useState } from "react";
 
 const STORAGE_KEY = "vital-cookie-consent";
 const GA_ID = "G-058ZZ72VSB";
-const OPEN_EVENT = "vital:open-cookie-banner";
 
 type Consent = "accepted" | "rejected" | null;
 
@@ -34,12 +33,6 @@ export function CookieBanner() {
     if (!choice) {
       setVisible(true);
     }
-  }, []);
-
-  useEffect(() => {
-    const open = () => setVisible(true);
-    window.addEventListener(OPEN_EVENT, open);
-    return () => window.removeEventListener(OPEN_EVENT, open);
   }, []);
 
   const accept = useCallback(() => {
@@ -99,9 +92,4 @@ export function CookieBanner() {
       </div>
     </div>
   );
-}
-
-export function openCookieBanner() {
-  if (typeof window === "undefined") return;
-  window.dispatchEvent(new CustomEvent(OPEN_EVENT));
 }

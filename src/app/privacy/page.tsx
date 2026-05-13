@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { CookieSettingsLink } from "@/components/CookieSettingsLink";
 import { LegalPageShell } from "@/components/LegalPageShell";
+import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
 
 const LAST_UPDATED_ISO = "2026-05-13";
 const LAST_UPDATED_LABEL = "13 May 2026";
@@ -121,16 +121,12 @@ export default function PrivacyPage() {
       <ul>
         <li>
           Use the cookie banner on your first visit to accept or reject
-          analytics. You can change your decision at any time using the{" "}
-          <CookieSettingsLink
-            className="text-cream underline-offset-4 hover:underline"
-            label="cookie settings"
-          />{" "}
-          link.
+          analytics. Your choice is remembered locally in your browser.
         </li>
         <li>
-          Clear cookies and site data in your browser settings to reset your
-          choice.
+          To change your decision later, clear cookies and site data for
+          this site in your browser settings. The banner will then appear
+          again on your next visit.
         </li>
         <li>
           Install the official{" "}
@@ -148,16 +144,25 @@ export default function PrivacyPage() {
         If you are based in the UK, the EU, or another jurisdiction with similar
         data protection laws, you have rights to access, correct, delete or
         restrict processing of your personal data. Because we do not knowingly
-        hold any personal data about individual readers, these requests will
-        typically result in confirming there is nothing to disclose. To get in
-        touch, see the contact section below.
+        hold any personal data about individual readers ourselves, these
+        rights are exercised against Google as the data processor for the
+        anonymous analytics described above. You can manage or delete your
+        Google data directly from your Google account at{" "}
+        <a
+          href="https://myactivity.google.com/myactivity"
+          rel="noreferrer noopener"
+          target="_blank"
+        >
+          myactivity.google.com
+        </a>
+        .
       </p>
 
       <h2 id="children">Children</h2>
       <p>
         Vital is written for adults. We do not knowingly collect information
-        from anyone under 16. If you believe a child has provided us with
-        personal information, please contact us and we will delete it.
+        from anyone under 16. Because we do not hold personal information
+        ourselves, there is nothing held on this site to delete on request.
       </p>
 
       <h2 id="security">Security and retention</h2>
@@ -176,13 +181,15 @@ export default function PrivacyPage() {
         updated version.
       </p>
 
-      <h2 id="contact">Contact</h2>
+      <h2 id="related">Related</h2>
       <p>
-        For any privacy question, email{" "}
-        <a href="mailto:hello@vital.example.com">hello@vital.example.com</a>.
-        For our full terms, see the{" "}
-        <Link href="/terms">terms of use</Link>.
+        For the full terms that govern your use of this site, see our{" "}
+        <Link href="/terms">terms of use</Link>. For how we research,
+        source and correct guides, see our{" "}
+        <Link href="/editorial-standards">editorial standards</Link>.
       </p>
+
+      <MedicalDisclaimer variant="prose" />
     </LegalPageShell>
   );
 }

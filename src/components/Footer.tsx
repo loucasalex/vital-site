@@ -1,8 +1,9 @@
 import Link from "next/link";
 
-import { CookieSettingsLink } from "@/components/CookieSettingsLink";
-
-const FOOTER_NAV: Array<{ heading: string; links: Array<{ label: string; href: string }> }> = [
+const FOOTER_NAV: Array<{
+  heading: string;
+  links: Array<{ label: string; href: string }>;
+}> = [
   {
     heading: "Topics",
     links: [
@@ -16,10 +17,9 @@ const FOOTER_NAV: Array<{ heading: string; links: Array<{ label: string; href: s
   {
     heading: "Vital",
     links: [
-      { label: "About", href: "/#about" },
-      { label: "Editorial standards", href: "/#standards" },
-      { label: "Contact", href: "/#contact" },
-      { label: "Press", href: "/#press" },
+      { label: "About", href: "/about" },
+      { label: "Editorial standards", href: "/editorial-standards" },
+      { label: "Press", href: "/press" },
     ],
   },
 ];
@@ -49,23 +49,6 @@ export function Footer() {
               Practical guides without biohacking theatre, influencer noise or
               supplement hype.
             </p>
-            <div className="mt-2 flex items-center gap-3">
-              {[
-                { label: "Instagram", short: "IG", href: "#ig" },
-                { label: "Twitter / X", short: "X", href: "#x" },
-                { label: "YouTube", short: "YT", href: "#yt" },
-                { label: "RSS", short: "RS", href: "#rss" },
-              ].map((s) => (
-                <Link
-                  key={s.label}
-                  href={s.href}
-                  aria-label={s.label}
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-ink-line bg-ink-elevated text-[11px] font-medium text-cream-muted transition-colors hover:border-cream/30 hover:text-cream"
-                >
-                  {s.short}
-                </Link>
-              ))}
-            </div>
           </div>
 
           <div className="grid grid-cols-2 gap-10 lg:col-span-5 lg:col-start-8 lg:grid-cols-2">
@@ -94,20 +77,19 @@ export function Footer() {
         <div className="mt-16 flex flex-col gap-4 border-t border-ink-line pt-8 text-xs text-cream-dim md:flex-row md:items-center md:justify-between">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <span>© {new Date().getFullYear()} Vital.</span>
-            <span aria-hidden className="hidden h-1 w-1 rounded-full bg-cream-dim md:inline-block" />
+            <span
+              aria-hidden
+              className="hidden h-1 w-1 rounded-full bg-cream-dim md:inline-block"
+            />
             <Link href="/privacy" className="transition hover:text-cream">
               Privacy
             </Link>
             <Link href="/terms" className="transition hover:text-cream">
               Terms
             </Link>
-            <CookieSettingsLink
-              className="transition hover:text-cream"
-              label="Cookie settings"
-            />
           </div>
           <span className="text-cream-dim">
-            Designed and written in three time zones.
+            An independent publication.
           </span>
         </div>
       </div>

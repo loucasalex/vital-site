@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { LegalPageShell } from "@/components/LegalPageShell";
+import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
 
 const LAST_UPDATED_ISO = "2026-05-13";
 const LAST_UPDATED_LABEL = "13 May 2026";
@@ -41,16 +42,12 @@ export default function TermsPage() {
         not agree, please stop using the site.
       </p>
 
-      <div className="callout">
-        <strong>Important: this is not medical advice</strong>
-        Vital publishes general, evidence-led guides for healthy adults.
-        Nothing on this site is medical advice, diagnosis or treatment. We do
-        not know your individual health history. Before changing how you
-        train, eat, sleep, or take any medication or supplement, speak to a
-        qualified healthcare professional. If you have or suspect a medical
-        condition, see a doctor. If you are experiencing a medical emergency,
-        contact your local emergency services.
-      </div>
+      <MedicalDisclaimer variant="prose" />
+      <p>
+        If you have or suspect a medical condition, see a doctor. If you
+        are experiencing a medical emergency, contact your local emergency
+        services.
+      </p>
 
       <h2 id="about-the-site">What this site is</h2>
       <p>
@@ -164,10 +161,12 @@ export default function TermsPage() {
         updated version.
       </p>
 
-      <h2 id="contact">Contact</h2>
+      <h2 id="related">Related</h2>
       <p>
-        Questions about these terms? Email{" "}
-        <a href="mailto:hello@vital.example.com">hello@vital.example.com</a>.
+        For how we handle the small amount of data this site collects, see
+        our <Link href="/privacy">privacy policy</Link>. For how we
+        research, source and correct guides, see our{" "}
+        <Link href="/editorial-standards">editorial standards</Link>.
       </p>
     </LegalPageShell>
   );
