@@ -1,7 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { formatPublishedAt, type Article } from "@/data/articles";
+import {
+  formatPublishedAt,
+  getArticlePath,
+  type Article,
+} from "@/data/articles";
 import { getCategoryLabel } from "@/data/categories";
 
 type ArticleCardProps = {
@@ -40,7 +44,7 @@ function DefaultCard({
 }) {
   return (
     <Link
-      href={`/articles/${article.slug}`}
+      href={getArticlePath(article)}
       className="group flex flex-col gap-5"
     >
       <div className="relative aspect-[5/3] w-full overflow-hidden rounded-2xl border border-ink-line">
@@ -85,7 +89,7 @@ function CompactCard({
 }) {
   return (
     <Link
-      href={`/articles/${article.slug}`}
+      href={getArticlePath(article)}
       className="group flex items-start gap-5 border-t border-ink-line pt-10 first:border-t-0 first:pt-0"
     >
       <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-xl border border-ink-line sm:h-32 sm:w-32">

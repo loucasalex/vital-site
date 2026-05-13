@@ -1,7 +1,7 @@
 import Link from "next/link";
 
-import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { Navbar } from "@/components/Navbar";
 
 export default function NotFound() {
   return (
@@ -20,10 +20,10 @@ export default function NotFound() {
             Browse our current guides instead.
           </p>
           <Link
-            href="/#featured"
+            href="/popular"
             className="group mt-2 inline-flex items-center gap-2 rounded-full bg-cream px-5 py-3 text-sm font-medium text-ink transition-all duration-300 hover:bg-cream-soft"
           >
-            View all guides
+            Popular reads
             <span
               aria-hidden
               className="inline-block transition-transform duration-300 group-hover:translate-x-1"

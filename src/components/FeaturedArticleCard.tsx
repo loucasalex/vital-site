@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { ArticleMeta } from "@/components/ArticleCard";
-import type { Article } from "@/data/articles";
+import { getArticlePath, type Article } from "@/data/articles";
 import { getCategoryAccent, getCategoryLabel } from "@/data/categories";
 
 type FeaturedArticleCardProps = {
@@ -18,7 +18,7 @@ export function FeaturedArticleCard({
 }: FeaturedArticleCardProps) {
   return (
     <Link
-      href={`/articles/${article.slug}`}
+      href={getArticlePath(article)}
       className={[
         "group relative flex flex-col gap-7 overflow-hidden",
         className ?? "",

@@ -19,21 +19,38 @@ import {
   getCategoryAccent,
   getCategoryBySlug,
   getCategoryLabel,
+  isCategorySlug,
 } from "@/data/categories";
 
 export function generateStaticParams() {
-  return ARTICLES.map((article) => ({ slug: article.slug }));
+  return ARTICLES.map((article) => ({
+    category: article.category,
+    slug: article.slug,
+  }));
 }
 
 export const dynamicParams = false;
 
+type Params = { category: string; slug: string };
+
+function resolveArticle(category: string, slug: string) {
+  if (!isCategorySlug(category)) return null;
+  const article = getArticleBySlug(slug);
+  if (!article || article.category !== category) return null;
+  return article;
+}
+
+function articlePath(category: string, slug: string) {
+  return `/${category}/${slug}`;
+}
+
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<Params>;
 }): Promise<Metadata> {
-  const { slug } = await params;
-  const article = getArticleBySlug(slug);
+  const { category, slug } = await params;
+  const article = resolveArticle(category, slug);
 
   if (!article) {
     return {
@@ -42,16 +59,17 @@ export async function generateMetadata({
   }
 
   const cleanTitle = article.title.replace(/\.$/, "");
+  const canonical = articlePath(article.category, article.slug);
 
   return {
     title: cleanTitle,
     description: article.description,
-    alternates: { canonical: `/articles/${article.slug}` },
+    alternates: { canonical },
     openGraph: {
       title: cleanTitle,
       description: article.description,
       type: "article",
-      url: `/articles/${article.slug}`,
+      url: canonical,
       publishedTime: article.publishedAt,
       authors: [article.author],
       tags: [getCategoryLabel(article.category)],
@@ -74,10 +92,10 @@ export async function generateMetadata({
 export default async function ArticlePage({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<Params>;
 }) {
-  const { slug } = await params;
-  const article = getArticleBySlug(slug);
+  const { category: categoryParam, slug } = await params;
+  const article = resolveArticle(categoryParam, slug);
 
   if (!article) {
     notFound();
@@ -101,7 +119,7 @@ export default async function ArticlePage({
       name: "Vital",
     },
     articleSection: getCategoryLabel(article.category),
-    mainEntityOfPage: `/articles/${article.slug}`,
+    mainEntityOfPage: articlePath(article.category, article.slug),
   };
 
   return (

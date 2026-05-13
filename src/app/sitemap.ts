@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { getAllArticles } from "@/data/articles";
+import { getAllArticles, getArticlePath } from "@/data/articles";
 import { getAllCategories } from "@/data/categories";
 import { SITE_URL } from "@/lib/site";
 
@@ -45,7 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   const articleEntries: MetadataRoute.Sitemap = articles.map((article) => ({
-    url: `${SITE_URL}/articles/${article.slug}`,
+    url: `${SITE_URL}${getArticlePath(article)}`,
     lastModified: new Date(article.publishedAt),
     changeFrequency: "monthly",
     priority: 0.8,

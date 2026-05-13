@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import {
   formatPublishedAt,
+  getArticlePath,
   getPopularArticles,
   type Article,
 } from "@/data/articles";
@@ -124,7 +125,7 @@ function RankedArticleRow({ article, rank }: RankedArticleRowProps) {
 
   return (
     <Link
-      href={`/articles/${article.slug}`}
+      href={getArticlePath(article)}
       className="group relative grid grid-cols-[auto_1fr] items-start gap-x-6 gap-y-5 border-t border-ink-line py-10 transition-colors first:border-t-0 first:pt-0 hover:border-ink-line-strong md:grid-cols-[auto_1fr_minmax(0,260px)] md:gap-x-10 md:py-12"
     >
       {/* Rank index */}

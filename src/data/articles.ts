@@ -523,6 +523,16 @@ export const ARTICLES: Article[] = [
   },
 ];
 
+/**
+ * Canonical path for an article on the site. Centralised so the URL shape
+ * can change in one place. Today: /[category]/[slug].
+ */
+export function getArticlePath(
+  article: Pick<Article, "slug" | "category">,
+): string {
+  return `/${article.category}/${article.slug}`;
+}
+
 export function getAllArticles(): Article[] {
   return [...ARTICLES].sort((a, b) =>
     a.publishedAt < b.publishedAt ? 1 : -1,
