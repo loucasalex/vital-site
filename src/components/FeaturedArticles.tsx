@@ -8,16 +8,47 @@ import {
   getFeaturedArticle,
   type Article,
 } from "@/data/articles";
+import type { CategorySlug } from "@/data/categories";
+
+/**
+ * Picks up to `count` side cards, preferring articles in categories
+ * different from the featured article so the homepage feature strip
+ * always reflects more than one section of the magazine.
+ */
+function pickDiverseSideCards(
+  featured: Article,
+  count: number,
+): Article[] {
+  const candidates = getAllArticles().filter(
+    (a) => a.slug !== featured.slug,
+  );
+  const seen = new Set<CategorySlug>([featured.category]);
+  const diverse: Article[] = [];
+
+  for (const article of candidates) {
+    if (diverse.length >= count) break;
+    if (!seen.has(article.category)) {
+      diverse.push(article);
+      seen.add(article.category);
+    }
+  }
+
+  for (const article of candidates) {
+    if (diverse.length >= count) break;
+    if (!diverse.includes(article)) {
+      diverse.push(article);
+    }
+  }
+
+  return diverse;
+}
 
 export function FeaturedArticles() {
   const featured = getFeaturedArticle() ?? getAllArticles()[0];
-  const sideCards = getAllArticles()
-    .filter((a) => a.slug !== featured?.slug)
-    .slice(0, 2);
-
   if (!featured) {
     return null;
   }
+  const sideCards = pickDiverseSideCards(featured, 2);
 
   return (
     <section id="featured" className="relative py-24 md:py-32">

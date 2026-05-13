@@ -26,6 +26,221 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "daily-30-minute-walk",
+    title: "Why a daily 30-minute walk changes everything.",
+    category: "lifestyle",
+    excerpt:
+      "The most undersold habit in health writing. What thirty quiet minutes of walking, every day, actually does for your body and your head.",
+    description:
+      "A practical guide to building a daily walking habit. What thirty minutes of low-intensity movement actually does for cardiovascular health, blood sugar and mood, plus how to fit it into a normal week.",
+    author: "The Vital team",
+    publishedAt: "2026-05-13",
+    readTime: "5 min read",
+    featured: false,
+    cover:
+      "radial-gradient(80% 60% at 100% 0%, #2d2418 0%, transparent 60%), radial-gradient(70% 50% at 0% 100%, #1a1610 0%, transparent 60%), linear-gradient(135deg, #1d1812 0%, #07050a 100%)",
+    image: "/articles/lifestyle-walking.jpg",
+    imageAlt:
+      "A solitary figure walking down a tree-lined street in the warm low light of late afternoon, long shadows falling across the path.",
+    content: [
+      {
+        type: "paragraph",
+        text: "It is the most undersold habit in health writing. Not a class, not a programme, not a metric to chase. Just thirty minutes a day on your feet, outside if possible, at a pace where you can hold a conversation.",
+      },
+      {
+        type: "paragraph",
+        text: "It looks like nothing. It is one of the few things that quietly improves almost every system in your body at the same time, and it is one of the very few that almost everyone can actually keep up.",
+      },
+      { type: "heading", level: 2, text: "What thirty minutes buys you" },
+      {
+        type: "paragraph",
+        text: "Walking at a normal pace sits comfortably in cardio zone 1. It is light enough to be sustainable every day, hard enough to nudge the systems that matter. Done daily, the effects accumulate without you noticing.",
+      },
+      {
+        type: "list",
+        items: [
+          "Cardiovascular fitness. Daily low-intensity work gently raises aerobic capacity over months. It will not make you fast, but it lowers your resting heart rate and improves how efficiently your heart pumps.",
+          "Blood sugar. A short walk after a meal blunts the post-meal glucose spike more than almost any supplement or hack on the internet. Ten minutes is enough to matter.",
+          "Mood. The combination of rhythmic movement, daylight and a change of scenery is consistently associated with lower self-reported anxiety. It is not a cure, but it is real.",
+          "Joints and tissue. Cartilage is fed by movement, not rest. A daily easy walk keeps knees, hips and ankles working without loading them like a workout.",
+          "Mental space. Thirty uninterrupted minutes outside is one of the few places left in modern life where nothing is asking for your attention.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "If the only health habit you ever build is a daily 30-minute walk, you have done more than most people manage in a decade of starting and quitting programmes.",
+      },
+      { type: "heading", level: 2, text: "How to actually fit it in" },
+      {
+        type: "paragraph",
+        text: "The point of walking is that it does not require willpower if you remove the friction. Pick a time the rest of your life already cooperates with.",
+      },
+      {
+        type: "list",
+        items: [
+          "Morning. Walk straight after your first coffee. You get daylight on your retina, which sets your sleep clock for the night.",
+          "Lunch. A loop around the block after eating shifts blood sugar, breaks up sitting, and clears your head for the afternoon.",
+          "Evening. After dinner, before the sofa. It separates the work day from the night and helps with digestion.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Pick one of these three and do it most days. Two walks is better than one. Three walks is a quiet luxury. None of them has to be brisk or technical.",
+      },
+      { type: "heading", level: 2, text: "What to expect over time" },
+      {
+        type: "list",
+        items: [
+          "Week 1: it feels short. Resist the temptation to make it harder.",
+          "Week 4: you are no longer thinking about whether to go. The habit anchors itself to whatever you paired it with.",
+          "Week 12: resting heart rate is usually a couple of beats lower, sleep is a touch deeper, mood is more stable. Nothing dramatic. Everything slightly better.",
+        ],
+      },
+      { type: "heading", level: 2, text: "Common objections, briefly" },
+      {
+        type: "list",
+        items: [
+          "It is too short to count. It is not. Daily, low-intensity volume is the most under-credited variable in long-term health.",
+          "It will not make me lose weight. Probably not on its own. It will, however, change appetite, sleep and mood in ways that make every other change easier.",
+          "I do not have thirty minutes. You almost certainly have two ten-minute windows and a five. Split it.",
+          "It is raining. Wear a coat. Keep going. The continuity is the point.",
+        ],
+      },
+      { type: "heading", level: 2, text: "The honest bottom line" },
+      {
+        type: "paragraph",
+        text: "A daily walk is not exciting and it does not market well. It is, by a wide margin, the highest-return health habit available to most people. Start tomorrow. Do not stop. Most of the rest of this site assumes you already are.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-build-better-energy",
+    title: "How to build better energy without overhauling your life.",
+    category: "performance",
+    excerpt:
+      "Most people do not need a supplement stack or a biohacking routine. They need to sleep enough and stop chasing every new optimisation. A boring, evidence-led guide to feeling functional.",
+    description:
+      "An honest look at the foundational levers that actually move energy levels: sleep, light, food, caffeine, movement and stress, plus the things that quietly do not help.",
+    author: "The Vital team",
+    publishedAt: "2026-05-12",
+    readTime: "6 min read",
+    featured: false,
+    cover:
+      "radial-gradient(80% 60% at 0% 0%, #1a2540 0%, transparent 60%), radial-gradient(60% 50% at 100% 100%, #0d1426 0%, transparent 60%), linear-gradient(155deg, #0f1626 0%, #050810 100%)",
+    image: "/articles/performance-energy.jpg",
+    imageAlt:
+      "A single dark cup of coffee on a slate countertop beside a window in the soft cool light of early morning.",
+    content: [
+      {
+        type: "paragraph",
+        text: "Energy is the wrong word, but it is the one we all use, so we will keep using it. What people mean when they say they have no energy is usually some mixture of poor sleep, low daylight, too much stress, not enough movement, food at strange hours, and caffeine in the wrong places.",
+      },
+      {
+        type: "paragraph",
+        text: "Almost none of that requires a supplement stack, a biohacking routine or a new bracelet. Most of it is boring, repeatable and free. This is the short version.",
+      },
+      { type: "heading", level: 2, text: "Where energy actually comes from" },
+      {
+        type: "paragraph",
+        text: "On a daily timescale, how you feel is mostly downstream of six levers. None of them are exciting individually. Together they do almost all of the work.",
+      },
+      {
+        type: "ordered-list",
+        items: [
+          "Sleep. Both how much and how regular.",
+          "Light. Morning daylight on your eyes, less artificial light at night.",
+          "Food. Enough total food, enough protein, eaten at sensible times.",
+          "Caffeine. The right amount, in the right window.",
+          "Movement. Most days, mostly light.",
+          "Stress and emotional load. The variable everyone wants to skip.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Almost all chronic low energy in healthy adults is some combination of these six being off. Fix the easy ones first.",
+      },
+      { type: "heading", level: 2, text: "Sleep, first and last" },
+      {
+        type: "paragraph",
+        text: "If sleep is the variable that is out, nothing else compensates. Caffeine, training and food cannot patch over a chronic short sleep schedule. The two things that matter most: a regular bedtime, and getting outside in the first hour after waking.",
+      },
+      {
+        type: "paragraph",
+        text: "If you only do one thing this week, do those two. Most other interventions are downstream.",
+      },
+      { type: "heading", level: 2, text: "Caffeine, used like a tool" },
+      {
+        type: "list",
+        items: [
+          "Delay your first coffee by 60 to 90 minutes after waking. Let cortisol rise naturally first. Your morning will feel less spiky.",
+          "Cut off caffeine by early afternoon. Around noon for sensitive sleepers, 2 p.m. as a generous limit. Caffeine has a half-life of about five hours.",
+          "Two coffees a day is plenty for most people. Three is a ceiling, not a target.",
+        ],
+      },
+      { type: "heading", level: 2, text: "Eat for steady fuel" },
+      {
+        type: "paragraph",
+        text: "Energy dips through the day are often a food problem. The pattern that works for most people: enough total food, protein at every main meal, and not letting blood sugar yo-yo on a diet of refined carbs and snacks.",
+      },
+      {
+        type: "list",
+        items: [
+          "Eat a real breakfast, even if it is small. A protein source plus something slow.",
+          "Build lunch around a protein source rather than around bread or rice.",
+          "Save the largest carb load for after training or after the working day, not the start of it.",
+        ],
+      },
+      { type: "heading", level: 2, text: "Move most days, mostly easy" },
+      {
+        type: "paragraph",
+        text: "The fastest way to feel more energetic is, paradoxically, to spend more energy. A daily thirty-minute walk, plus two or three light-to-moderate training sessions a week, is the boring foundation. Anything beyond that is bonus, not requirement.",
+      },
+      {
+        type: "callout",
+        text: "Counterintuitive but consistent: people with low energy almost always benefit more from gentle daily movement than from rest. Resting hard is rarely the missing ingredient.",
+      },
+      { type: "heading", level: 2, text: "The stress lever everyone skips" },
+      {
+        type: "paragraph",
+        text: "Chronic stress is the most common driver of low energy in healthy people, and the hardest one to read on a spreadsheet. The marker to watch is not how busy you feel. It is whether you have any unstructured time in your week at all.",
+      },
+      {
+        type: "paragraph",
+        text: "Twenty minutes a day with nothing scheduled, no input, no phone, walks or sit or stares at a wall, will do more for energy than another supplement. It feels strange the first week. It works by the third.",
+      },
+      { type: "heading", level: 2, text: "What does not move the needle" },
+      {
+        type: "list",
+        items: [
+          "Most energy supplements. Caffeine works, taurine and B vitamins do not noticeably improve energy if you eat a normal diet.",
+          "Cold plunges as a daily energy hack. They feel sharp, but the effect is short-lived and inconsistent.",
+          "Tracking every metric. The act of tracking does not produce energy. Sleeping and eating better does.",
+        ],
+      },
+      { type: "heading", level: 2, text: "A simple one-week reset" },
+      {
+        type: "ordered-list",
+        items: [
+          "Pick a bedtime within a 30-minute window. Stick to it for seven nights.",
+          "Get outside within an hour of waking, even briefly, every day.",
+          "Move the last coffee of the day to before lunch.",
+          "Eat protein at all three main meals.",
+          "Take one thirty-minute walk a day, ideally after a meal.",
+          "Block twenty minutes of unstructured time. Use it for nothing in particular.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If a full week of that does not noticeably move how you feel, that is useful information. Persistent fatigue with other symptoms (weight changes, poor mood, breathlessness, brain fog that does not lift) is worth a conversation with a doctor. There are real medical reasons for low energy, and they have real treatments.",
+      },
+      { type: "heading", level: 2, text: "The honest bottom line" },
+      {
+        type: "paragraph",
+        text: "Energy is built, not bought. Sleep enough, see daylight early, eat enough protein, time caffeine like an adult, move most days, and leave a little room in the week for nothing. Everything else is decoration.",
+      },
+    ],
+  },
+  {
     slug: "zone-2-training-practical-guide",
     title: "Zone 2 training: a practical guide for busy people.",
     category: "training",
@@ -345,9 +560,11 @@ export function getRelatedArticles(slug: string, limit = 2): Article[] {
  * a balanced mix across categories.
  */
 const POPULAR_SLUGS: readonly string[] = [
-  "zone-2-training-practical-guide",
+  "daily-30-minute-walk",
   "how-to-improve-sleep-quality",
   "how-much-protein-do-you-need",
+  "zone-2-training-practical-guide",
+  "how-to-build-better-energy",
 ] as const;
 
 export function getPopularArticles(): Article[] {
