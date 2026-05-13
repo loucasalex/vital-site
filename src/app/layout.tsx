@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     "A modern health and performance publication for real people. Practical guides on training, recovery, nutrition, lifestyle and performance, without biohacking theatre, influencer noise or supplement hype.",
   metadataBase: new URL("https://vital.example.com"),
   verification: {
-    google: "uaqKtH3Bn3dWYmokFKAtu9TjJqySXE3gdIz8uJWzGD0",
+    google: "XvsNSe52_hSoHQsLmLIN8mO3Yx_bcEmkz1u9gFwgKio",
   },
   openGraph: {
     title: "Vital · Performance & health optimisation for real life.",
