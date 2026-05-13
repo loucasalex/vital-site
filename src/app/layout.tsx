@@ -4,6 +4,7 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import Script from "next/script";
 
 import { CookieBanner } from "@/components/CookieBanner";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const GA_MEASUREMENT_ID = "G-058ZZ72VSB";
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
   },
   description:
     "A modern health and performance publication for real people. Practical guides on training, recovery, nutrition, lifestyle and performance, without biohacking theatre, influencer noise or supplement hype.",
-  metadataBase: new URL("https://vital.example.com"),
+  metadataBase: new URL(SITE_URL),
   verification: {
     google: "XvsNSe52_hSoHQsLmLIN8mO3Yx_bcEmkz1u9gFwgKio",
   },
