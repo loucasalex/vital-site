@@ -16,11 +16,7 @@ const FOOTER_NAV: Array<{
   },
   {
     heading: "Vital",
-    links: [
-      { label: "About", href: "/about" },
-      { label: "Editorial standards", href: "/editorial-standards" },
-      { label: "Press", href: "/press" },
-    ],
+    links: [{ label: "About", href: "/about" }],
   },
 ];
 

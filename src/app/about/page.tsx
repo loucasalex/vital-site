@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import { ContentPageShell } from "@/components/ContentPageShell";
 
@@ -70,10 +69,21 @@ export default function AboutPage() {
       <p>
         Every guide is researched, sourced from peer-reviewed work where
         possible, and written in plain English. We try to be honest about
-        what we know, what is contested, and what is unknown. Our full
-        editorial process and sourcing policy is documented in our{" "}
-        <Link href="/editorial-standards">editorial standards</Link>.
+        what we know, what is contested, and what is unknown.
       </p>
+      <ul>
+        <li>
+          We prefer systematic reviews and recognised guidelines over
+          single studies, and say so when the evidence base is thin.
+        </li>
+        <li>
+          We do not run sponsored placements or affiliate links.
+        </li>
+        <li>
+          When we get something wrong, we correct it and note it on the
+          article.
+        </li>
+      </ul>
 
       <h2 id="what-we-do-not-do">What we do not do</h2>
       <ul>

@@ -184,9 +184,7 @@ export default function PrivacyPage() {
       <h2 id="related">Related</h2>
       <p>
         For the full terms that govern your use of this site, see our{" "}
-        <Link href="/terms">terms of use</Link>. For how we research,
-        source and correct guides, see our{" "}
-        <Link href="/editorial-standards">editorial standards</Link>.
+        <Link href="/terms">terms of use</Link>.
       </p>
 
       <MedicalDisclaimer variant="prose" />

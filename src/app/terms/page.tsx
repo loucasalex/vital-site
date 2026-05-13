@@ -164,9 +164,7 @@ export default function TermsPage() {
       <h2 id="related">Related</h2>
       <p>
         For how we handle the small amount of data this site collects, see
-        our <Link href="/privacy">privacy policy</Link>. For how we
-        research, source and correct guides, see our{" "}
-        <Link href="/editorial-standards">editorial standards</Link>.
+        our <Link href="/privacy">privacy policy</Link>.
       </p>
     </LegalPageShell>
   );

@@ -54,8 +54,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = (
     [
       { path: "about", priority: 0.5 },
-      { path: "editorial-standards", priority: 0.5 },
-      { path: "press", priority: 0.4 },
       { path: "privacy", priority: 0.3 },
       { path: "terms", priority: 0.3 },
     ] as const
