@@ -221,6 +221,123 @@
 }
 
 /* ------------------------------------------------------------------ */
+/* Legal prose. Same reading rhythm as articles, but without the      */
+/* editorial drop cap or oversized lead paragraph.                    */
+/* ------------------------------------------------------------------ */
+
+.legal-prose {
+  max-width: 65ch;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--color-cream-soft);
+}
+
+@media (min-width: 768px) {
+  .legal-prose {
+    font-size: 1.125rem;
+    line-height: 1.78;
+  }
+}
+
+.legal-prose > * + * {
+  margin-top: 1.25rem;
+}
+
+.legal-prose > p + p {
+  margin-top: 1.25rem;
+}
+
+.legal-prose > h2 {
+  margin-top: 2.75rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-cream);
+  font-size: 1.5rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .legal-prose > h2 {
+    font-size: 1.875rem;
+  }
+}
+
+.legal-prose > h2::before {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 1px;
+  background: var(--color-ink-line-strong);
+  margin-bottom: 0.875rem;
+}
+
+.legal-prose > h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.25rem;
+  color: var(--color-cream);
+  font-size: 1.125rem;
+  line-height: 1.25;
+  letter-spacing: -0.012em;
+  font-weight: 500;
+}
+
+.legal-prose ul,
+.legal-prose ol {
+  padding-left: 1.4rem;
+  color: var(--color-cream-soft);
+}
+
+.legal-prose ul {
+  list-style: disc;
+}
+
+.legal-prose ol {
+  list-style: decimal;
+}
+
+.legal-prose li + li {
+  margin-top: 0.5rem;
+}
+
+.legal-prose a {
+  color: var(--color-cream);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(245, 241, 232, 0.35);
+  transition: text-decoration-color 200ms ease;
+}
+
+.legal-prose a:hover {
+  text-decoration-color: var(--color-cream);
+}
+
+.legal-prose strong {
+  color: var(--color-cream);
+  font-weight: 600;
+}
+
+.legal-prose .callout {
+  margin-top: 1.75rem;
+  border-radius: 1rem;
+  border: 1px solid var(--color-ink-line-strong);
+  background: rgba(199, 255, 122, 0.04);
+  padding: 1.25rem 1.25rem;
+  color: var(--color-cream);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.legal-prose .callout strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-cream-muted);
+}
+
+/* ------------------------------------------------------------------ */
 /* Subtle motion. No parallax tricks, just calm entrances and hovers. */
 /* ------------------------------------------------------------------ */
 

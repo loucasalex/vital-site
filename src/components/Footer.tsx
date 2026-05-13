@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+import { CookieSettingsLink } from "@/components/CookieSettingsLink";
+
 const FOOTER_NAV: Array<{ heading: string; links: Array<{ label: string; href: string }> }> = [
   {
     heading: "Topics",
@@ -93,15 +95,16 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <span>© {new Date().getFullYear()} Vital.</span>
             <span aria-hidden className="hidden h-1 w-1 rounded-full bg-cream-dim md:inline-block" />
-            <Link href="#privacy" className="hover:text-cream">
+            <Link href="/privacy" className="transition hover:text-cream">
               Privacy
             </Link>
-            <Link href="#terms" className="hover:text-cream">
+            <Link href="/terms" className="transition hover:text-cream">
               Terms
             </Link>
-            <Link href="#cookies" className="hover:text-cream">
-              Cookies
-            </Link>
+            <CookieSettingsLink
+              className="transition hover:text-cream"
+              label="Cookie settings"
+            />
           </div>
           <span className="text-cream-dim">
             Designed and written in three time zones.
