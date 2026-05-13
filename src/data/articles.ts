@@ -339,6 +339,28 @@ export function getRelatedArticles(slug: string, limit = 2): Article[] {
   return [...sameCategory, ...otherCategory].slice(0, limit);
 }
 
+/**
+ * Manually curated "best starting points" order. We do not yet have a real
+ * popularity metric, so this list is editorially chosen to give new readers
+ * a balanced mix across categories.
+ */
+const POPULAR_SLUGS: readonly string[] = [
+  "zone-2-training-practical-guide",
+  "how-to-improve-sleep-quality",
+  "how-much-protein-do-you-need",
+] as const;
+
+export function getPopularArticles(): Article[] {
+  const bySlug = new Map(ARTICLES.map((a) => [a.slug, a] as const));
+  const curated = POPULAR_SLUGS.map((slug) => bySlug.get(slug)).filter(
+    (a): a is Article => Boolean(a),
+  );
+  const remainder = getAllArticles().filter(
+    (a) => !POPULAR_SLUGS.includes(a.slug),
+  );
+  return [...curated, ...remainder];
+}
+
 export function formatPublishedAt(iso: string): string {
   return new Intl.DateTimeFormat("en-GB", {
     day: "numeric",

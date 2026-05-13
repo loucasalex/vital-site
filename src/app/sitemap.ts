@@ -15,6 +15,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 1,
   };
 
+  const popular: MetadataRoute.Sitemap[number] = {
+    url: `${SITE_URL}/popular`,
+    lastModified: articles.length
+      ? new Date(
+          articles
+            .map((a) => new Date(a.publishedAt).getTime())
+            .reduce((a, b) => (b > a ? b : a), 0),
+        )
+      : now,
+    changeFrequency: "weekly",
+    priority: 0.9,
+  };
+
   const categoryEntries: MetadataRoute.Sitemap = getAllCategories().map(
     (category) => {
       const latestInCategory = articles
@@ -53,5 +66,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority,
   }));
 
-  return [home, ...categoryEntries, ...articleEntries, ...staticPages];
+  return [home, popular, ...categoryEntries, ...articleEntries, ...staticPages];
 }

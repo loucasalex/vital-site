@@ -120,11 +120,11 @@ export default async function ArticlePage({
           <div className="mx-auto max-w-5xl px-6 lg:px-10">
             <div className="flex flex-col gap-8">
               <Link
-                href={category ? `/${category.slug}` : "/#featured"}
+                href={category ? `/${category.slug}` : "/popular"}
                 className="inline-flex w-fit items-center gap-2 text-sm text-cream-muted transition-colors hover:text-cream"
               >
                 <span aria-hidden>←</span>
-                Back to {category ? category.name : "all guides"}
+                Back to {category ? category.name : "popular reads"}
               </Link>
 
               <div className="flex flex-wrap items-center gap-3">
@@ -227,7 +227,7 @@ export default async function ArticlePage({
               <SectionHeader
                 eyebrow="Keep reading"
                 title="More practical guides."
-                action={{ href: "/#featured", label: "View all guides" }}
+                action={{ href: "/popular", label: "View all guides" }}
               />
               <div className="mt-12 grid grid-cols-1 gap-10 md:grid-cols-2">
                 {related.map((a) => (

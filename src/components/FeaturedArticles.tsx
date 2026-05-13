@@ -23,7 +23,7 @@ export function FeaturedArticles() {
     <section id="featured" className="relative py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <SectionHeader
-          eyebrow="The Edit"
+          eyebrow="Popular reads"
           title="Practical reading, worth your time."
           description="Our first guides. Short, useful and well-researched."
           action={{ href: "#categories", label: "Browse topics" }}

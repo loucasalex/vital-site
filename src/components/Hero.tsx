@@ -48,10 +48,10 @@ export function Hero() {
             style={{ animationDelay: "220ms" }}
           >
             <Link
-              href="#featured"
+              href="/popular"
               className="group inline-flex items-center gap-2 rounded-full bg-cream px-5 py-3 text-sm font-medium text-ink transition-all duration-300 hover:bg-cream-soft"
             >
-              Read articles
+              Popular reads
               <span
                 aria-hidden
                 className="inline-block transition-transform duration-300 group-hover:translate-x-1"

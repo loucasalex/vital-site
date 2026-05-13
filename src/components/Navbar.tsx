@@ -60,10 +60,10 @@ export function Navbar() {
         </nav>
 
         <Link
-          href="/#featured"
+          href="/popular"
           className="group hidden items-center gap-2 rounded-full bg-cream px-4 py-2 text-sm font-medium text-ink transition-all duration-300 hover:bg-cream-soft md:inline-flex"
         >
-          Read articles
+          Popular reads
           <span
             aria-hidden
             className="inline-block translate-x-0 transition-transform duration-300 group-hover:translate-x-0.5"
@@ -121,11 +121,11 @@ export function Navbar() {
             </Link>
           ))}
           <Link
-            href="/#featured"
+            href="/popular"
             onClick={() => setOpen(false)}
             className="mt-2 inline-flex items-center justify-center rounded-full bg-cream px-4 py-2.5 text-sm font-medium text-ink"
           >
-            Read articles
+            Popular reads
           </Link>
         </nav>
       </div>

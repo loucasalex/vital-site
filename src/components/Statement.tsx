@@ -41,10 +41,10 @@ export function Statement() {
             </p>
 
             <Link
-              href="#featured"
+              href="/popular"
               className="group mt-4 inline-flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-medium text-cream transition-all duration-300 hover:bg-ink-soft"
             >
-              Read articles
+              Popular reads
               <span
                 aria-hidden
                 className="inline-block transition-transform duration-300 group-hover:translate-x-0.5"
