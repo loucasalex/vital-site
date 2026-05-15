@@ -244,6 +244,211 @@ export const ARTICLES: Article[] = [
     ],
   },
   {
+    slug: "hrv-explained-simply",
+    title: "HRV explained simply.",
+    category: "performance",
+    excerpt:
+      "Heart rate variability is everywhere on wearables now. What it actually measures, what a good number means, and how to use it without letting a morning score run your week.",
+    description:
+      "A plain-language guide to heart rate variability (HRV). What it measures, why it changes, how to read your baseline on a wearable, and when to act on it versus when to ignore it.",
+    author: "The Vital team",
+    publishedAt: "2026-05-17",
+    readTime: "8 min read",
+    featured: false,
+    cover:
+      "radial-gradient(80% 60% at 50% 0%, rgba(245, 241, 232, 0.12) 0%, transparent 65%), radial-gradient(70% 50% at 0% 100%, #1a2540 0%, transparent 60%), linear-gradient(180deg, #131316 0%, #07070a 100%)",
+    image: "/articles/performance-hrv.jpg",
+    imageAlt:
+      "A fitness watch on a wrist resting on dark bedding in soft blue morning light, shallow depth of field.",
+    content: [
+      {
+        type: "paragraph",
+        text: "Heart rate variability, or HRV, has moved from sports labs to breakfast tables. Your watch reports a number each morning. Apps colour it green or red. Coaches quote it. The implication is that a single score tells you whether to train hard, rest, or cancel your life.",
+      },
+      {
+        type: "paragraph",
+        text: "HRV is useful. It is also widely misunderstood. This guide explains what the number actually reflects, why it moves day to day, and how to use it as one signal among many, not as a verdict on your body.",
+      },
+      { type: "heading", level: 2, text: "What HRV actually is" },
+      {
+        type: "paragraph",
+        text: "Your heart does not beat like a metronome. The gap between beats varies slightly from one beat to the next. That variation is heart rate variability.",
+      },
+      {
+        type: "paragraph",
+        text: "Higher HRV, in most healthy adults, generally means your autonomic nervous system has more flexibility to shift between alertness and calm. Lower HRV often shows up when you are stressed, ill, under-slept, or carrying a heavy training load. It is a window into recovery and nervous system balance, not a grade on your fitness.",
+      },
+      {
+        type: "list",
+        items: [
+          "It is measured in milliseconds between heartbeats (common on chest straps and many watches overnight).",
+          "Apps often show a single daily score, usually from a morning reading or an overnight average.",
+          "The number is personal. Your useful range is not the same as someone else's.",
+        ],
+      },
+      { type: "heading", level: 2, text: "The nervous system, without the lecture" },
+      {
+        type: "paragraph",
+        text: "Two branches of your autonomic nervous system pull on the heart like reins. The sympathetic branch ramps you up (training, deadlines, caffeine, arguments). The parasympathetic branch calms you down (sleep, easy breathing, safety). HRV reflects how much room you have to move between those states.",
+      },
+      {
+        type: "callout",
+        text: "HRV is not heart rate. A low resting heart rate can coexist with low HRV when you are tired or overreached. Check both trends, not one number in isolation.",
+      },
+      { type: "heading", level: 2, text: "Why your score moves" },
+      {
+        type: "paragraph",
+        text: "Day-to-day swings are normal. A single low morning is often noise. Several lows in a row, alongside how you feel, usually means something real is stacking up.",
+      },
+      {
+        type: "list",
+        items: [
+          "Sleep. Short or fragmented sleep is one of the fastest ways to drop HRV.",
+          "Alcohol. Even modest drinking often suppresses overnight HRV more than people expect.",
+          "Hard training. A heavy session can lower HRV for one to three days while you adapt.",
+          "Illness and travel. Jet lag, colds and chronic stress all show up in the data.",
+          "Measurement consistency. Different devices, wrist positions and sick nights distort comparisons.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "If HRV is low and you also slept badly, the first fix is usually ",
+          },
+          {
+            text: "sleep hygiene",
+            href: "/recovery/how-to-improve-sleep-quality",
+          },
+          {
+            text: ", not a new supplement stack.",
+          },
+        ],
+      },
+      { type: "heading", level: 2, text: "What a good number means" },
+      {
+        type: "paragraph",
+        text: "There is no universal HRV target. Age, genetics, fitness, device and measurement method all shift the baseline. A score that looks low on a leaderboard might be fine for you if it is stable and you feel well.",
+      },
+      {
+        type: "list",
+        items: [
+          "Compare yourself to your own rolling average, usually a seven to twenty-eight day baseline on the app you use.",
+          "Look for sustained trends, not one red morning after a late night.",
+          "Pair HRV with subjective markers: mood, soreness, motivation, session quality.",
+          "Use resting heart rate as a cross-check. Both drifting up for a week often means load or life stress is outpacing recovery.",
+        ],
+      },
+      { type: "heading", level: 2, text: "How to use HRV without obsessing" },
+      {
+        type: "paragraph",
+        text: "The point of tracking is better decisions, not anxiety before coffee. A simple framework beats checking the app every hour.",
+      },
+      {
+        type: "ordered-list",
+        items: [
+          "Measure the same way most days. Overnight on the wrist you already wear, or first thing with the same posture.",
+          "Green or at baseline: train as planned. You do not need permission from the watch, but alignment is reassuring.",
+          "Moderately below baseline: keep training if you feel fine, but avoid stacking max efforts. Prefer easy aerobic work.",
+          "Well below baseline for three or more days: pull volume back, prioritise sleep and food, and treat it as a recovery week signal.",
+          "Ignore single-day spikes up or down unless symptoms match.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "Remember that ",
+          },
+          {
+            text: "recovery is more than rest",
+            href: "/recovery/why-recovery-is-not-rest",
+          },
+          {
+            text: ". HRV is one line on the dashboard. Sleep, nutrition, easy movement and training load still do most of the work.",
+          },
+        ],
+      },
+      { type: "heading", level: 2, text: "Wearables: useful or noise?" },
+      {
+        type: "paragraph",
+        text: "Consumer wearables are good enough for trends if you wear them consistently. They are not lab-grade. Optical sensors on the wrist can misread during restless sleep, tight straps, or cold hands. Chest straps are more accurate but less convenient.",
+      },
+      {
+        type: "list",
+        items: [
+          "Pick one ecosystem and stay with it for months before judging whether it helps.",
+          "Turn off push notifications that score your readiness before you have had water and daylight.",
+          "Use weekly averages in the app, not the daily drama.",
+          "If the number makes you skip movement you would otherwise enjoy, the tool has stopped helping.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "Most people get more return from fixing ",
+          },
+          {
+            text: "energy fundamentals",
+            href: "/performance/how-to-build-better-energy",
+          },
+          {
+            text: " than from optimising HRV to the last millisecond.",
+          },
+        ],
+      },
+      { type: "heading", level: 2, text: "When not to train based on HRV alone" },
+      {
+        type: "paragraph",
+        text: "A low HRV day is not automatically a rest day. Some athletes compete well on depressed scores. Others feel great with a mediocre number. Use HRV to adjust the edges of the week, not to veto every session.",
+      },
+      {
+        type: "list",
+        items: [
+          "Train if: HRV is slightly down but sleep was fine, legs feel fresh, and the session is already planned as moderate.",
+          "Modify if: HRV is down, sleep was poor, and you planned intervals or a heavy lift. Swap for easy cardio or technique work.",
+          "Rest if: HRV, resting heart rate, mood and performance are all off for several days, or you are getting sick.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "Easy aerobic work such as ",
+          },
+          {
+            text: "Zone 2",
+            href: "/training/zone-2-training-practical-guide",
+          },
+          {
+            text: " often supports recovery without adding much nervous system stress. Hard intervals on a depleted week usually do not.",
+          },
+        ],
+      },
+      { type: "heading", level: 2, text: "Practical takeaways" },
+      {
+        type: "list",
+        items: [
+          "HRV measures beat-to-beat variation, a rough read on nervous system flexibility.",
+          "Your baseline matters more than any absolute number or online chart.",
+          "Sleep, alcohol, illness and training load move the score faster than most hacks.",
+          "Use seven-day trends plus how you feel, not one morning in isolation.",
+          "If tracking increases stress, simplify or stop. The watch works for you, not the other way around.",
+        ],
+      },
+      { type: "heading", level: 2, text: "The honest bottom line" },
+      {
+        type: "paragraph",
+        text: "HRV is a useful nudge toward recovery when life and training pile up. It is not a oracle. Build a stable sleep schedule, eat enough, train with some easy days in the mix, and use your wearable to confirm what your body already hinted at.",
+      },
+      {
+        type: "paragraph",
+        text: "Persistent chest pain, palpitations, fainting or unexplained breathlessness are medical issues, not wearable issues. See a clinician. For everyone else, treat HRV as context, keep the boring habits first, and let the number support your judgment instead of replacing it.",
+      },
+    ],
+  },
+  {
     slug: "zone-2-training-practical-guide",
     title: "Zone 2 training: a practical guide for busy people.",
     category: "training",
@@ -684,6 +889,243 @@ export const ARTICLES: Article[] = [
     ],
   },
   {
+    slug: "why-recovery-is-not-rest",
+    title: "Why recovery is not rest.",
+    category: "recovery",
+    excerpt:
+      "Rest is one ingredient. Recovery is the full process of adapting to training, stress and life. What active recovery actually means, and how to build a week that repairs instead of stalls.",
+    description:
+      "Recovery is not the same as rest. A practical guide to what recovery actually involves: sleep, nutrition, easy movement, load management and stress, plus signs you are under-recovered and a simple weekly template.",
+    author: "The Vital team",
+    publishedAt: "2026-05-16",
+    readTime: "9 min read",
+    featured: false,
+    cover:
+      "radial-gradient(90% 70% at 0% 0%, #1a2840 0%, transparent 55%), radial-gradient(70% 55% at 100% 100%, #121820 0%, transparent 55%), linear-gradient(150deg, #141a24 0%, #050707 100%)",
+    image: "/articles/recovery-not-rest.jpg",
+    imageAlt:
+      "A foam roller and resistance band on a yoga mat in soft morning light, with a calm empty room behind.",
+    content: [
+      {
+        type: "paragraph",
+        text: "Recovery has become a lifestyle category. Compression boots, cold plunges, infrared panels, recovery smoothies. Most of it sells the feeling of doing something without changing the variables that actually decide whether you adapt or just get tired.",
+      },
+      {
+        type: "paragraph",
+        text: "Here is the useful distinction: rest is stopping. Recovery is the process your body uses to repair tissue, refill fuel stores, calm the nervous system and get ready for the next demand. You need both, but they are not the same thing, and confusing them is why many people train hard, rest hard, and still feel flat.",
+      },
+      { type: "heading", level: 2, text: "What recovery actually is" },
+      {
+        type: "paragraph",
+        text: "After a hard session, muscle fibres need repair, glycogen needs refilling, connective tissue needs load and unload in the right ratio, and your autonomic nervous system needs to shift back toward calm. None of that happens because you sat on the sofa for forty-eight hours. It happens when sleep, food, easy movement and sensible training volume line up over days and weeks.",
+      },
+      {
+        type: "list",
+        items: [
+          "Structural repair. Protein, sleep and time. Skimp on any of the three and soreness lingers longer than it should.",
+          "Metabolic refill. Carbohydrates and sleep restore glycogen. Under-eating while training hard is a common hidden recovery failure.",
+          "Nervous system downshift. Easy walking, breath work, social connection and actual downtime move you out of fight-or-flight mode. Scrolling in bed does not.",
+          "Load management. The week you just had matters as much as the day after a session. Recovery is a pattern, not an event.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "If your recovery plan is only rest days and gadgets, you are optimising the least important slice of the pie.",
+      },
+      { type: "heading", level: 2, text: "Rest is necessary. It is not sufficient." },
+      {
+        type: "paragraph",
+        text: "Complete rest has a place. After illness, injury flare-ups or a genuinely brutal week, a downshift day helps. The mistake is treating every tired week as a rest problem when the real issue is often sleep debt, under-fuelling, or training that is too hard too often.",
+      },
+      {
+        type: "list",
+        items: [
+          "Rest without sleep still fails. Eight hours in bed beats any recovery modality invented this decade.",
+          "Rest without food still fails. Chronic low energy after training is often a protein or total calorie issue, not a recovery product issue.",
+          "Rest without any movement can backfire. Joints stiffen, mood drops, and easy blood flow that helps repair never shows up.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "The boring foundation is still ",
+          },
+          {
+            text: "sleep done properly",
+            href: "/recovery/how-to-improve-sleep-quality",
+          },
+          {
+            text: ". Everything else is seasoning.",
+          },
+        ],
+      },
+      { type: "heading", level: 2, text: "Active recovery: what actually helps" },
+      {
+        type: "paragraph",
+        text: "Active recovery means low-stress movement and habits that support repair without adding meaningful training load. It is not a second workout dressed up in wellness language.",
+      },
+      {
+        type: "list",
+        items: [
+          "Easy walking. Twenty to forty minutes at a conversational pace improves blood flow, mood and glucose control without beating up tissue.",
+          "Mobility and gentle stretching. Five to fifteen minutes on tight areas after sitting or hard sessions. Not an hour of foam rolling while watching television.",
+          "Light cycling or swimming. Useful if your main training is high impact. Keep heart rate low and effort genuinely easy.",
+          "Breathing and downshift time. Ten minutes with no input, a shower, or a walk without headphones. The goal is nervous system calm, not productivity.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "A ",
+          },
+          {
+            text: "daily thirty-minute walk",
+            href: "/lifestyle/daily-30-minute-walk",
+          },
+          {
+            text: " is one of the highest-return recovery tools available. It is also the thing people skip because it does not look like recovery on social media.",
+          },
+        ],
+      },
+      { type: "heading", level: 2, text: "How training and recovery fit together" },
+      {
+        type: "paragraph",
+        text: "Recovery does not happen in a vacuum. The stimulus has to match the repair capacity. Hard training without enough easy days, sleep or food is not discipline. It is debt.",
+      },
+      {
+        type: "list",
+        items: [
+          "Alternate hard and easy. After a heavy lower-body day, the next day should not be another max effort on the same patterns.",
+          "Keep most cardio easy. Hard intervals have a place. They should not fill every session you label cardio.",
+          "Deload on purpose. Every six to ten weeks, or when performance, sleep and mood all slide together, cut volume in half for a week. Keep some intensity, drop the pile-on.",
+          "Strength still matters. Muscle and tendon adapt to load. Under-training and over-resting do not build resilience.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "If you lift, pair hard sessions with ",
+          },
+          {
+            text: "Zone 2 work",
+            href: "/training/zone-2-training-practical-guide",
+          },
+          {
+            text: " and walking rather than adding more intensity everywhere. If you are new to lifting, read ",
+          },
+          {
+            text: "strength training for longevity",
+            href: "/training/strength-training-for-longevity",
+          },
+          {
+            text: " for a sane weekly template before you worry about recovery gadgets.",
+          },
+        ],
+      },
+      { type: "heading", level: 2, text: "Nutrition and stress: the quiet levers" },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "Training breaks you down on purpose. ",
+          },
+          {
+            text: "Protein",
+            href: "/nutrition/how-much-protein-do-you-need",
+          },
+          {
+            text: " and enough total food build you back up. Chronic under-eating while training three or four times a week is one of the most common reasons people feel they recover poorly.",
+          },
+        ],
+      },
+      {
+        type: "list",
+        items: [
+          "Protein at every main meal. Roughly twenty-five to forty grams per sitting for most adults who train.",
+          "Carbohydrates around harder sessions. You do not need a perfect plan. You do need fuel on the days you actually work.",
+          "Alcohol and late heavy meals. Both fragment sleep and blunt repair. Not forbidden. Just costly when recovery is the goal.",
+          "Stress load. Work pressure, poor sleep and emotional strain compete for the same recovery resources as your gym sessions.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "When ",
+          },
+          {
+            text: "energy feels chronically low",
+            href: "/performance/how-to-build-better-energy",
+          },
+          {
+            text: ", fix sleep, food and life load before buying another recovery tool. The tool is rarely the bottleneck.",
+          },
+        ],
+      },
+      { type: "heading", level: 2, text: "Signs you are under-recovered" },
+      {
+        type: "paragraph",
+        text: "Track trends across one to two weeks, not a single bad morning. Several of these together usually mean the week needs less load, not more willpower.",
+      },
+      {
+        type: "list",
+        items: [
+          "Resting heart rate elevated several mornings in a row.",
+          "Sessions that used to feel manageable now feel heavy from the first set or first kilometre.",
+          "Sleep is long enough on paper but you wake unrefreshed most days.",
+          "Irritability, brain fog, or loss of appetite without another explanation.",
+          "Small aches that do not settle between sessions.",
+          "Needing caffeine to feel normal by mid-morning, every day.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "One tired day is life. A fortnight of flat sessions, broken sleep and grumpy evenings is a recovery problem worth addressing directly.",
+      },
+      { type: "heading", level: 2, text: "A simple recovery-friendly week" },
+      {
+        type: "paragraph",
+        text: "This is a template for a busy adult who trains two or three times a week and wants to feel better, not a professional athlete schedule.",
+      },
+      {
+        type: "ordered-list",
+        items: [
+          "Two or three strength or hard training days, spaced out.",
+          "Two easy aerobic sessions (walks count).",
+          "One day that is genuinely light: walk, mobility, early night.",
+          "Daily protein and a consistent sleep window.",
+          "Optional deload week when markers slide for more than ten days.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What you can stop buying into",
+      },
+      {
+        type: "list",
+        items: [
+          "Cold exposure as a daily requirement. Useful for some people, some of the time. Not a substitute for sleep.",
+          "Extreme fasting on hard training weeks. Often reduces repair more than it helps.",
+          "Back-to-back rest days with zero movement. Usually worse than an easy walk.",
+          "Treating soreness as failure. Some soreness is normal. Persistent joint pain or declining performance is not.",
+        ],
+      },
+      { type: "heading", level: 2, text: "The honest bottom line" },
+      {
+        type: "paragraph",
+        text: "Recovery is the whole system: sleep, food, easy movement, sensible training load and a life that is not permanently maxed out. Rest is one lever. Pull it when you need to, but do not mistake lying still for repairing well.",
+      },
+      {
+        type: "paragraph",
+        text: "Build the boring week first. Walk most days, sleep on schedule, eat enough protein, train hard when it is time to train hard, and go easy when it is not. The gadgets can wait until that foundation is boringly consistent.",
+      },
+    ],
+  },
+  {
     slug: "how-much-protein-do-you-need",
     title: "How much protein you actually need.",
     category: "nutrition",
@@ -820,6 +1262,8 @@ export function getRelatedArticles(slug: string, limit = 2): Article[] {
  */
 const POPULAR_SLUGS: readonly string[] = [
   "daily-30-minute-walk",
+  "hrv-explained-simply",
+  "why-recovery-is-not-rest",
   "how-to-improve-sleep-quality",
   "how-much-protein-do-you-need",
   "zone-2-training-practical-guide",
