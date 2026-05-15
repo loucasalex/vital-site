@@ -9,7 +9,9 @@
     "lint": "eslint",
     "seo:fetch": "tsx scripts/fetch-search-console.ts",
     "seo:analyse": "tsx scripts/analyse-search-console.ts",
-    "seo:run": "npm run seo:fetch && npm run seo:analyse"
+    "seo:run": "npm run seo:fetch && npm run seo:analyse",
+    "article:draft": "tsx scripts/generate-article-draft.ts",
+    "article:approve": "tsx scripts/approve-draft.ts"
   },
   "dependencies": {
     "@next/third-parties": "^16.2.6",

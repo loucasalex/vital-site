@@ -48,3 +48,6 @@ service-account*.json
 
 # generated SEO reports (regeneratable from the API)
 /data/search-console/
+
+# AI article drafts (review before approve)
+/data/drafts/

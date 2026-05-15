@@ -116,3 +116,68 @@ and run `seo:fetch` again.
    or outlines.
 4. Review, edit, and publish manually. This stage is intentionally not
    automated.
+
+## AI Publishing Automation (v1)
+
+Semi-automated article workflow. AI drafts content for human review. Nothing is
+committed, pushed, or deployed automatically.
+
+### Safety model
+
+1. `article:draft` creates a JSON draft in `data/drafts/` (gitignored).
+2. You review and edit the draft, add the hero JPG to `public/articles/`.
+3. `article:approve` inserts the article into `src/data/articles.ts`.
+4. You run `npm run build`, then commit and push when ready.
+
+### Files
+
+| Path | Purpose |
+| --- | --- |
+| `data/articles-backlog.md` | Queued article ideas |
+| `data/article-system-prompt.md` | Editorial rules for the AI |
+| `data/drafts/[slug].json` | Generated drafts awaiting review |
+| `data/search-console/content-opportunities.json` | Optional SEO input |
+
+### Environment variables
+
+Add to `.env.local`:
+
+| Variable | Required | Description |
+| --- | --- | --- |
+| `OPENAI_API_KEY` | For drafts | OpenAI API key for `article:draft` |
+| `OPENAI_MODEL` | No | Model override (default: `gpt-4o-mini`) |
+
+### Commands
+
+```bash
+# Generate a draft (interactive picker)
+npm run article:draft
+
+# List backlog + SEO ideas
+npm run article:draft -- --list
+
+# Generate from a specific idea
+npm run article:draft -- --idea "Sleep debt explained"
+
+# Generate from Search Console idea #1
+npm run article:draft -- --from-seo 1
+
+# Approve a draft into src/data/articles.ts
+npm run article:approve -- my-article-slug
+
+# Also add to the popular page list
+npm run article:approve -- my-article-slug --popular
+```
+
+### Draft JSON fields
+
+Each draft includes: `title`, `slug`, `category`, `excerpt`, `metaTitle`,
+`metaDescription`, `readTime`, `content`, `suggestedInternalLinks`,
+`suggestedHeroImagePrompt`, `imageAlt`, `imageFilename`, and `status: "draft"`.
+
+### After approve
+
+- Category pages and sitemap update on the next `npm run build` (no manual sitemap edit).
+- Backlog items are marked `[x]` when the draft recorded a `backlogItem`.
+- Hero images are not generated automatically. Add `public/articles/[filename].jpg`
+  before building, using `suggestedHeroImagePrompt` as a brief.
