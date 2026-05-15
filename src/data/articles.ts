@@ -1,7 +1,10 @@
 import type { CategorySlug } from "./categories";
 
+export type TextSegment = { text: string; href?: string };
+
 export type ContentBlock =
   | { type: "paragraph"; text: string }
+  | { type: "paragraph"; segments: TextSegment[] }
   | { type: "heading"; level: 2 | 3; text: string }
   | { type: "list"; items: string[] }
   | { type: "ordered-list"; items: string[] }
@@ -332,6 +335,252 @@ export const ARTICLES: Article[] = [
       {
         type: "paragraph",
         text: "Zone 2 is not a hack. It is the slow, boring, unfashionable foundation that makes every other thing you do work better. Two or three sessions a week, kept genuinely easy, will outperform almost any other intervention for general health and longevity within three months. The hard part is the discipline to keep it slow.",
+      },
+    ],
+  },
+  {
+    slug: "strength-training-for-longevity",
+    title: "Strength training for longevity: what actually moves the needle.",
+    category: "training",
+    excerpt:
+      "Muscle and bone are not vanity metrics. They are the infrastructure that keeps you independent, resilient and injury-resistant as the decades pass. A calm, practical guide to lifting for a long life.",
+    description:
+      "A practical guide to strength training for longevity. What the evidence supports, a minimum effective programme for busy adults, and how to pair lifting with cardio, sleep and protein without the hype.",
+    author: "The Vital team",
+    publishedAt: "2026-05-15",
+    readTime: "11 min read",
+    featured: false,
+    cover:
+      "radial-gradient(90% 70% at 100% 0%, #2a3220 0%, transparent 55%), radial-gradient(70% 55% at 0% 100%, #101610 0%, transparent 55%), linear-gradient(140deg, #161c14 0%, #050707 100%)",
+    image: "/articles/training-strength-longevity.jpg",
+    imageAlt:
+      "A pair of worn leather lifting straps and a chalk-dusted barbell on a dark gym floor in soft side light.",
+    content: [
+      {
+        type: "paragraph",
+        text: "Longevity conversations online drift quickly toward supplements, cold exposure and exotic biomarkers. The intervention with some of the strongest observational and trial evidence is much less photogenic: picking up something heavy, a few times a week, for years.",
+      },
+      {
+        type: "paragraph",
+        text: "Strength training is not only for people who want bigger arms. It builds and preserves muscle, yes, but it also loads bone, trains balance, improves glucose control and makes the ordinary tasks of life (carrying bags, getting off the floor, recovering from a fall) easier for longer. This guide is for adults who are not preparing for a platform meet. It is for people who want a body that still works well at seventy.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why strength matters beyond muscle",
+      },
+      {
+        type: "paragraph",
+        text: "Muscle mass peaks in your thirties and drifts down from there unless you deliberately push back. That drift is not cosmetic. It is tied to falls, frailty, slower recovery from illness and a higher risk of losing independence.",
+      },
+      {
+        type: "list",
+        items: [
+          "Bone density responds to load. Walking helps maintenance; squats, hinges and carries actually signal bone to stay dense.",
+          "Connective tissue and joint capacity improve when you move through full ranges under control, not when you avoid loading altogether.",
+          "Metabolic health improves because muscle is a large sink for glucose. More muscle generally means better blood sugar handling, even without changing your weight much.",
+          "Confidence in movement compounds. People who feel strong on a barbell tend to move more in daily life, which feeds back into everything else.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The goal is not to look like a poster. The goal is to keep a reserve of strength, bone and balance that you can spend down slowly across decades, not in a single bad year.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What the evidence actually supports",
+      },
+      {
+        type: "paragraph",
+        text: "No single study proves that a specific rep scheme will add years to your life. The useful signal comes from large cohorts, randomised trials in older adults and decades of sports medicine practice converging on the same picture.",
+      },
+      {
+        type: "list",
+        items: [
+          "Resistance training is consistently associated with lower all-cause mortality in observational data, especially when people also do some aerobic work.",
+          "Trials in adults over sixty show that two to three sessions per week improve strength, gait speed and markers of frailty, even when participants start from a low base.",
+          "Intensity matters more than novelty. Sets taken close to failure (roughly two to four reps left in the tank) build strength and muscle more reliably than endless light pump work.",
+          "Consistency over years beats perfection for a month. The dose that works is the one you will still be doing next winter.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "Cardio still matters. ",
+          },
+          {
+            text: "Easy aerobic work",
+            href: "/training/zone-2-training-practical-guide",
+          },
+          {
+            text: " supports heart, vessels and recovery between harder sessions. Strength and cardio are not competitors. They are two lines on the same bank account.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "A minimum effective programme",
+      },
+      {
+        type: "paragraph",
+        text: "You do not need a six-day split. Most busy adults who are new or returning to lifting do well on two or three full-body sessions per week, forty-five to sixty minutes each, built around a handful of compound patterns.",
+      },
+      { type: "heading", level: 3, text: "The movement menu" },
+      {
+        type: "list",
+        items: [
+          "Squat pattern: goblet squat, split squat or leg press.",
+          "Hinge pattern: Romanian deadlift, trap-bar deadlift or hip hinge with dumbbells.",
+          "Push: bench press, dumbbell press or push-ups progressed over time.",
+          "Pull: row variation and lat pulldown or pull-up progression.",
+          "Carry or brace: farmer carry, suitcase carry or dead bug for trunk control.",
+        ],
+      },
+      { type: "heading", level: 3, text: "Sets, reps and progression" },
+      {
+        type: "list",
+        items: [
+          "Two to four hard sets per movement, two or three times per week.",
+          "Most work in the six to twelve rep range for muscle and joint-friendly loading. Heavier fives are fine if technique is solid.",
+          "Add a little load, a rep, or a set when the last session felt manageable. Small jumps beat heroic weeks followed by layoffs.",
+          "Stop most sets with one to three reps still in reserve. Grinding every set to failure is unnecessary and tends to beat up joints.",
+        ],
+      },
+      {
+        type: "heading", level: 3, text: "A simple weekly template" },
+      {
+        type: "list",
+        items: [
+          "Monday: squat pattern, push, row, carry.",
+          "Thursday: hinge, single-leg work, pull, trunk.",
+          "Optional Saturday: repeat the day you enjoy more, or swap in a long easy walk instead.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If three days is not realistic, two full-body sessions still move the needle. One session is maintenance at best. Zero is the default the body accepts.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to pair lifting with the rest of your week",
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "Treat strength as the anchor and arrange everything else around recovery. Most weeks look like: two or three lifts, two ",
+          },
+          {
+            text: "Zone 2 sessions",
+            href: "/training/zone-2-training-practical-guide",
+          },
+          {
+            text: ", and ",
+          },
+          {
+            text: "daily easy walking",
+            href: "/lifestyle/daily-30-minute-walk",
+          },
+          {
+            text: " if you can manage it. That is enough for health and longevity without living in Lycra.",
+          },
+        ],
+      },
+      {
+        type: "list",
+        items: [
+          "Separate your hardest lift day from your longest cardio day when possible. Same-day is fine; back-to-back max efforts are not.",
+          "Walk on lunch breaks or after dinner. It aids recovery and blood sugar without counting as another workout to dread.",
+          "Keep one day genuinely easy. Not a forced rest day full of chores. An actual downshift.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Recovery, protein and age",
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "Training provides the signal. ",
+          },
+          {
+            text: "Sleep",
+            href: "/recovery/how-to-improve-sleep-quality",
+          },
+          {
+            text: " and ",
+          },
+          {
+            text: "protein",
+            href: "/nutrition/how-much-protein-do-you-need",
+          },
+          {
+            text: " provide the materials. Skimp on either and you will feel like lifting does not work, when the programme was never the bottleneck.",
+          },
+        ],
+      },
+      {
+        type: "list",
+        items: [
+          "Aim for seven to eight hours in bed most nights. Fragmented sleep blunts strength gains as reliably as skipping sessions.",
+          "After forty, lean toward the higher end of daily protein guidance: roughly 1.6 to 2.0 grams per kilogram if you train, spread across meals.",
+          "Deload every six to ten weeks, or whenever sleep, mood and bar speed all trend down together. Cut volume in half for a week, keep some intensity, then build again.",
+        ],
+      },
+      {
+        type: "paragraph",
+        segments: [
+          {
+            text: "If ",
+          },
+          {
+            text: "energy is chronically flat",
+            href: "/performance/how-to-build-better-energy",
+          },
+          {
+            text: ", fix sleep, food and stress before adding a fourth gym day. More volume on an empty tank is how people conclude that lifting is not for them.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes to avoid",
+      },
+      {
+        type: "list",
+        items: [
+          "Programme hopping every month. Progress lives in repeating the same movements long enough to get better at them.",
+          "Chasing soreness. Being wrecked is not proof the session worked.",
+          "Skipping legs and pulls. Upper-body bench culture builds arms, not long-term resilience.",
+          "Ignoring pain that changes your movement. Sharp, joint-line or one-sided pain deserves a physio, not another set.",
+          "All supplements, no barbell. Creatine has evidence. Most other powders do not replace training.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Practical takeaways",
+      },
+      {
+        type: "ordered-list",
+        items: [
+          "Train full body two or three times per week. Compound lifts, most sets with a rep or two left.",
+          "Keep easy cardio and daily walking in the week. Strength plus aerobic work is the combination the data likes.",
+          "Eat enough protein and protect sleep like part of the programme, not an afterthought.",
+          "Progress slowly for years. The win is still lifting, not limping, in your next decade.",
+        ],
+      },
+      { type: "heading", level: 2, text: "The honest bottom line" },
+      {
+        type: "paragraph",
+        text: "Strength training for longevity is not a twelve-week challenge. It is a standing appointment with gravity, kept for life. Two or three honest sessions a week, paired with easy movement and the boring recovery habits, will do more for how you age than almost anything trending on social media. Start light, learn the movements, and stay with it.",
       },
     ],
   },

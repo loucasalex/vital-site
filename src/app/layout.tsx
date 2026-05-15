@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { GoogleAnalytics } from "@next/third-parties/google";
-import Script from "next/script";
 
 import { CookieBanner } from "@/components/CookieBanner";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const GA_MEASUREMENT_ID = "G-058ZZ72VSB";
-
-const consentInitScript = `(function(){try{var c=localStorage.getItem("vital-cookie-consent");if(c==="rejected"){window["ga-disable-${GA_MEASUREMENT_ID}"]=true;}}catch(e){}})();`;
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -62,11 +59,8 @@ export default function RootLayout({
       <body className="min-h-full bg-ink text-cream font-sans selection:bg-cream selection:text-ink">
         {children}
         <CookieBanner />
+        <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
       </body>
-      <Script id="ga-consent-init" strategy="beforeInteractive">
-        {consentInitScript}
-      </Script>
-      <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
     </html>
   );
 }

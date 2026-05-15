@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import type { ContentBlock } from "@/data/articles";
 
 export function ArticleContent({ blocks }: { blocks: ContentBlock[] }) {
@@ -11,6 +13,25 @@ export function ArticleContent({ blocks }: { blocks: ContentBlock[] }) {
 function renderBlock(block: ContentBlock, key: number) {
   switch (block.type) {
     case "paragraph":
+      if ("segments" in block) {
+        return (
+          <p key={key}>
+            {block.segments.map((segment, idx) =>
+              segment.href ? (
+                <Link
+                  key={idx}
+                  href={segment.href}
+                  className="text-cream underline decoration-cream/30 underline-offset-4 transition-colors hover:text-cream-soft hover:decoration-cream/60"
+                >
+                  {segment.text}
+                </Link>
+              ) : (
+                <span key={idx}>{segment.text}</span>
+              ),
+            )}
+          </p>
+        );
+      }
       return <p key={key}>{block.text}</p>;
 
     case "heading":

@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local OAuth / API credentials (never commit)
+*.gcp.json
+gcp-credentials*.json
+service-account*.json
+/credentials/
+
+# generated SEO reports (regeneratable from the API)
+/data/search-console/
