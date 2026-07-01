@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { GoogleAnalytics } from "@next/third-parties/google";
+import { Analytics } from "@vercel/analytics/next";
 
 import { CookieBanner } from "@/components/CookieBanner";
 import { SITE_URL } from "@/lib/site";
@@ -60,6 +61,7 @@ export default function RootLayout({
         {children}
         <CookieBanner />
         <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
+        <Analytics />
       </body>
     </html>
   );
